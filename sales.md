@@ -5,7 +5,7 @@
 ---
 
 ## Build #22 · RTX 3070 / Intel i7-11700F
-*October 2026*
+*November 2026*
 
 GPU: RTX 3070 (8GB GDDR6 VRAM)
 
