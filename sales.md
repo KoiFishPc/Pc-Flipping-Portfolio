@@ -2,6 +2,88 @@
 
 [🏠 Home](README.md) · [💰 Sales History](sales.md) · [📦 Current Inventory](inventory.md)
 
+## Build #25 · TBD
+*TBD*
+
+GPU: TBD
+
+CPU: TBD
+
+RAM: TBD
+
+Storage: TBD
+
+Motherboard: TBD
+
+Power Supply: TBD
+
+Case: TBD
+
+**Cost:** TBD · **Sold:** TBD · **Profit:** TBD
+
+Description: TBD
+
+**Lesson:** TBD
+
+![Build #25](pc_build_twentyfive.jpg)
+
+---
+
+## Build #24 · TBD
+*TBD*
+
+GPU: TBD
+
+CPU: TBD
+
+RAM: TBD
+
+Storage: TBD
+
+Motherboard: TBD
+
+Power Supply: TBD
+
+Case: TBD
+
+**Cost:** TBD · **Sold:** TBD · **Profit:** TBD
+
+Description: TBD
+
+**Lesson:** TBD
+
+![Build #24](pc_build_twentyfour.jpg)
+
+---
+
+## Build #23 · TBD
+*TBD*
+
+GPU: TBD
+
+CPU: TBD
+
+RAM: TBD
+
+Storage: TBD
+
+Motherboard: TBD
+
+Power Supply: TBD
+
+Case: TBD
+
+**Cost:** TBD · **Sold:** TBD · **Profit:** TBD
+
+Description: TBD
+
+**Lesson:** TBD
+
+![Build #23](pc_build_twentythree.jpg)
+
+---
+
+
 ---
 
 ## Build #22 · RTX 3070 / Intel i7-11700F
