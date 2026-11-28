@@ -8,6 +8,8 @@
 * **Ryzen 5 7600X ($108.67):** AVAILABLE ---- From eBay
 * **Ryzen 7 7700X ($120):** AVAILABLE ---- From Facebook Marketplace
 * **Ryzen 3 3100X ($5):** AVAILABLE ---- From PC build #07
+* **AMD Ryzen 7 5800X 3.8GHz 8-Core ($143.70):** AVAILABLE ---- From eBay
+* **AMD Ryzen 5 5600 3.5GHz 6-Core with Wraith Stealth Cooler ($301.70):** AVAILABLE ---- From eBay (3 units)
 ____________________________________________________________
 * **Ryzen 7 5800XT ($144):** USED ---- From eBay
 * **Ryzen 7 3800X ($60):** USED ---- From Facebook Marketplace
@@ -156,4 +158,3 @@ ____________________________________________________________
 * **AsianHorse Extension Cables ($22):** USED ---- From Amazon
 * **AsianHorse Extension Cables ($20):** USED ---- From Amazon
 * **3x Thermaltake fans ($10.50):** USED ---- From Amazon
-
