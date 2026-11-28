@@ -3,7 +3,7 @@
 [🏠 Home](README.md) · [💰 Sales History](sales.md) · [📦 Current Inventory](inventory.md)
 
 ## Build #25 · TBD
-*TBD*
+*December 2026*
 
 GPU: TBD
 
@@ -30,7 +30,7 @@ Description: TBD
 ---
 
 ## Build #24 · TBD
-*TBD*
+*December 2026*
 
 GPU: TBD
 
@@ -57,21 +57,21 @@ Description: TBD
 ---
 
 ## Build #23 · TBD
-*TBD*
+*December 2026*
 
-GPU: TBD
+GPU: Zotac GTX 1080
 
-CPU: TBD
+CPU: Ryzen 5 2600 - 6 cores / 12 threads
 
-RAM: TBD
+RAM: G.SKILL AEGIS 16GB - 3000mhz DDR4
 
-Storage: TBD
+Storage: 512gb nvme ssd + Seagate 512gb Sata sshd
 
-Motherboard: TBD
+Motherboard: GIGABYTE B550 UD AC
 
-Power Supply: TBD
+Power Supply: RAIDMAX 650W
 
-Case: TBD
+Case: Gamdias AURA GC1 ELITE
 
 **Cost:** TBD · **Sold:** TBD · **Profit:** TBD
 
@@ -80,9 +80,6 @@ Description: TBD
 **Lesson:** TBD
 
 ![Build #23](pc_build_twentythree.jpg)
-
----
-
 
 ---
 
@@ -97,7 +94,7 @@ RAM: 16GB (2x8GB) DDR4-3200
 
 Storage: HPE 960GB SATA III
 
-**Cost:** $350 · **Sold:** — · **Profit:** —
+**Cost:** $415.72 · **Sold:** — · **Profit:** —
 
 ![Build #22](pc_build_twentytwo.jpg)
 
