@@ -7,7 +7,7 @@
 * **Ryzen 7 5800X ($161.65):** AVAILABLE ---- From eBay
 * **Ryzen 5 7600X ($108.67):** AVAILABLE ---- From eBay
 * **Ryzen 7 7700X ($120):** AVAILABLE ---- From Facebook Marketplace
-* **Ryzen 7 5800XT ($144):** AVAILABLE ---- From eBay
+* **Ryzen 7 5800XT ($144):** USED ---- From eBay
 * **Ryzen 3 3100X ($5):** AVAILABLE ---- From PC build #07
 ____________________________________________________________
 * **Ryzen 7 3800X ($60):** USED ---- From Facebook Marketplace
@@ -20,7 +20,7 @@ ____________________________________________________________
 * **Ryzen 5 5600 + Cooler ($80):** USED ---- From a deal
 
 ## GPU
-* **RX 6800XT ($280):** AVAILABLE ---- Facebook Marketplace
+* **RX 6800XT ($280):** USED ---- Facebook Marketplace
 * **RTX 5060 ($250):** AVAILABLE ---- Facebook Marketplace
 * **RTX 4070 ti ($520):** AVAILABLE ---- Facebook Marketplace
 * **GTX 1080 ($50):** AVAILABLE ---- From PC build #16
@@ -43,7 +43,7 @@ ____________________________________________________________
 * **Gigabyte B850 GAMING WIFI6 ($82.90):** AVAILABLE ---- From eBay
 * **GIGABYTE B650 AORUS Elite AX ($77.16):** AVAILABLE ---- From eBay
 * **MSI B550M PRO-VDH WIFI ($38.69):** AVAILABLE ---- From eBay
-* **AsRock B550M-C ($66.32):** AVAILABLE ---- From eBay
+* **AsRock B550M-C ($66.32):** USED ---- From eBay
 * **GIGABYTE B550 ($66.87):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **MSI X470 GAMING PLUS MAX ($49.74):** USED ---- From eBay
@@ -59,7 +59,7 @@ ____________________________________________________________
 ## RAM
 * **OLOy 32gb - 3200mhz DDR4 ($94.72):** AVAILABLE ---- From eBay
 * **T-Force 32gb - 5600mhz DDR5 ($200):** AVAILABLE ---- From Facebook Marketplace
-* **RIPJAWS V 32gb - 3200mhz DDR4 ($75):** AVAILABLE ---- From PC build #16
+* **RIPJAWS V 32gb - 3200mhz DDR4 ($75):** USED ---- From PC build #16
 * **Trident Royal 32GB - 4000mhz DDR4 ($90):** AVAILABLE ---- From PC build #07
 ____________________________________________________________
 * **Corsair Vengeance RGB Pro 16gb - 3200mhz DDR4 ($30)** USED ---- From PC build #15
@@ -82,7 +82,7 @@ ____________________________________________________________
 * **Seagate 500gb sata ssd 6x ($11.06 each):** AVAILABLE ---- From eBay
 * **Samsung 860 QVO 1TB ($78.74):** AVAILABLE ---- From eBay
 * **Sandisk 1tb sata ssd ($78.29):** AVAILABLE ---- From eBay
-* **Teamgroup 1tb sata ssd ($73.04):** AVAILABLE ---- From eBay
+* **Teamgroup 1tb sata ssd ($73.04):** USED ---- From eBay
 * **960gb sata ssd ($65.72):** AVAILABLE ---- From eBay
 * **512gb nvme ssd 3x ($34 each):** AVAILABLE ---- From eBay
 ____________________________________________________________
@@ -104,7 +104,7 @@ ____________________________________________________________
 * **EVGA 1000W SuperNOVA GT ($40):** AVAILABLE ---- From eBay
 * **GAMEMAX 650W RGB ($30):** AVAILABLE ---- From eBay
 * **EVGA 650W BQ ($30):** AVAILABLE ---- IDK where
-* **EVGA 650W Supernova G2 ($30):** AVAILABLE ---- From Facebook Marketplace
+* **EVGA 650W Supernova G2 ($30):** USED ---- From Facebook Marketplace
 * **RAIDMAX 650W 3x ($34 each):** AVAILABLE ---- From newegg
 ____________________________________________________________
 * **850w modular ($20):** USED ---- From a deal
@@ -118,20 +118,20 @@ ____________________________________________________________
 ## COOLER
 * **Minorsonic CPU Cooler ($43.09):** AVAILABLE ---- From Amazon
 * **Cooler Master Hyper 212 2x ($13.50):** AVAILABLE ---- From Amazon
-* **Thermalrlght Aqua Elite 360 V6 ($59.24):** AVAILABLE ---- From Amazon
+* **Thermalrlght Aqua Elite 360 V6 ($59.24):** USED ---- From Amazon
 * **Arctic Liquid Freezer II ($20):** AVAILABLE ---- From PC build #02
 * **AIO Cooler ($25):** AVAILABLE ---- From a deal
 ____________________________________________________________
 * **AIO with screen ($30):** USED ---- From Facebook Marketplace
 * **Cooler Master Hyper 212 3x ($11.7 each):** USED ---- From Amazon
 * **Corsair Dual tower air cooler ($10):** USED ---- From a deal
+* **Cooler Master Hyper 212 1x ($13.50):** USED ---- From Amazon
   
 ## CASE
-* **Cooler Master Hyper 212 1x ($13.50):** USED ---- From Amazon
 * **Formula V Line Air Power G1 3x ($44.21 each):** AVAILABLE ---- From Newegg
 * **Gamdias AURA GC1 ELITE 4x ($44.11 each):** AVAILABLLE ---- From Newegg
 * **AeroCool D502A ($53.05):** AVAILABLE ---- From Amazon
-* **Lian Li V100 ($55):** AVAILABLE ---- From Amazon
+* **Lian Li V100 ($55):** USED ---- From Amazon
 ____________________________________________________________
 * **EVGA DG-7 ($10):** USED ---- from Facebook Marketplace
 * **IBUYPOWER PC case ($10):** USED ---- From PC build #03
@@ -156,3 +156,4 @@ ____________________________________________________________
 * **AsianHorse Extension Cables ($22):** USED ---- From Amazon
 * **AsianHorse Extension Cables ($20):** USED ---- From Amazon
 * **3x Thermaltake fans ($10.50):** USED ---- From Amazon
+
