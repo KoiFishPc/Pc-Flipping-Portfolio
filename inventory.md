@@ -63,7 +63,7 @@ ____________________________________________________________
 * **OLOy 32gb - 3200mhz DDR4 ($94.72):** AVAILABLE ---- From eBay
 * **T-Force 32gb - 5600mhz DDR5 ($200):** AVAILABLE ---- From Facebook Marketplace
 * **Trident Royal 32GB - 4000mhz DDR4 ($90):** AVAILABLE ---- From PC build #07
-* **G.SKILL 32GB - 3200mhz DDR4 ($100):** AVAILABLE ---- From a deal
+* **G.SKILL FLARE X 32GB - 3200mhz DDR4 ($100):** AVAILABLE ---- From a deal
 * **G.SKILL AEGIS 16GB - 3000mhz DDR4 ($40):** AVAILABLE ---- From a deal
 ____________________________________________________________
 * **RIPJAWS V 32gb - 3200mhz DDR4 ($75):** USED ---- From PC build #16
@@ -82,7 +82,7 @@ ____________________________________________________________
 * **Corsair LED 16gb - 3200mhz DDR4 ($50):** USED ---- From a deal
 * **Corsair LED 16gb - 2666mhz DDR4 ($40):** USED ---- From PC build #04
 * **TEAMGROUP 16gb - 2400mhz DDR4 ($30):** USED ---- From PC build #03
-* 
+
 ## STORAGE 
 * **Seagate 500gb sata ssd 6x ($11.06 each):** AVAILABLE ---- From eBay
 * **Samsung 860 QVO 1TB ($78.74):** AVAILABLE ---- From eBay
@@ -93,7 +93,6 @@ ____________________________________________________________
 ____________________________________________________________
 * **Teamgroup 1tb sata ssd ($73.04):** USED ---- From eBay
 * **Toshiba 512gb nvme ssd ($28.54):** USED ---- From eBay
-* **Western digital 512gb nvme ssd ($33.17):** USED---- From eBay
 * **512gb hdd:** USED ---- From one of the pc builds
 * **SAMSUNG 256gb sata ssd ($15)** USED ---- From a deal
 * **1tb hdd:** USED ---- From one of the pc builds
