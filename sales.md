@@ -40,7 +40,11 @@ Power Supply: EVGA SuperNOVA 650W G2
 
 Case: Lian Li Vector V100
 
-**Cost:** $809.45 · **Sold:** — · **Profit:** —
+**Cost:** $809.45 · **Sold:** $900 · **Profit:** $90.55
+
+Description: Easy build, smaller profit then usual however.
+
+**Lesson:** Don't spend so much money on cases and coolers.
 
 ![Build #21](pc_build_twentyone.jpg)
 
