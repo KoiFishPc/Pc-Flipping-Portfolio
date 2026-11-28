@@ -22,10 +22,10 @@ ____________________________________________________________
 * **Ryzen 5 5600 + Cooler ($80):** USED ---- From a deal
 
 ## GPU
-* **GTX 1080 ($80):** AVAILABLE ---- Facebook Marketplace
+* **Zotac GTX 1080 ($80):** AVAILABLE ---- Facebook Marketplace
 * **RTX 5060 ($250):** AVAILABLE ---- Facebook Marketplace
 * **RTX 4070 ti ($520):** AVAILABLE ---- Facebook Marketplace
-* **GTX 1080 ($50):** AVAILABLE ---- From PC build #16
+* **EVGA GTX 1080 ($50):** AVAILABLE ---- From PC build #16
 ____________________________________________________________
 * **RX 6800XT ($280):** USED ---- Facebook Marketplace
 * **RTX 2060 Super ($100):** USED ---- Facebook Marketplace
