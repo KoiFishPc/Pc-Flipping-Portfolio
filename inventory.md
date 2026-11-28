@@ -9,7 +9,7 @@
 * **Ryzen 7 7700X ($120):** AVAILABLE ---- From Facebook Marketplace
 * **Ryzen 3 3100X ($5):** AVAILABLE ---- From PC build #07
 * **AMD Ryzen 7 5800X ($143.70):** AVAILABLE ---- From eBay
-* **AMD Ryzen 5 5600 3x ($100.57 each):** AVAILABLE ---- From eBay 
+* **AMD Ryzen 5 5600 3x ($100.57 each):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **Ryzen 7 5800XT ($144):** USED ---- From eBay
 * **Ryzen 7 3800X ($60):** USED ---- From Facebook Marketplace
@@ -63,6 +63,8 @@ ____________________________________________________________
 * **OLOy 32gb - 3200mhz DDR4 ($94.72):** AVAILABLE ---- From eBay
 * **T-Force 32gb - 5600mhz DDR5 ($200):** AVAILABLE ---- From Facebook Marketplace
 * **Trident Royal 32GB - 4000mhz DDR4 ($90):** AVAILABLE ---- From PC build #07
+* **G.SKILL 32GB - 3200mhz DDR4 ($100):** AVAILABLE ---- From a deal
+* **G.SKILL AEGIS 16GB - 3000mhz DDR4 ($40):** AVAILABLE ---- From a deal
 ____________________________________________________________
 * **RIPJAWS V 32gb - 3200mhz DDR4 ($75):** USED ---- From PC build #16
 * **Corsair Vengeance RGB Pro 16gb - 3200mhz DDR4 ($30)** USED ---- From PC build #15
@@ -87,10 +89,11 @@ ____________________________________________________________
 * **Sandisk 1tb sata ssd ($78.29):** AVAILABLE ---- From eBay
 * **960gb sata ssd ($65.72):** AVAILABLE ---- From eBay
 * **512gb nvme ssd 3x ($34 each):** AVAILABLE ---- From eBay
-* **Western digital 512gb nvme ssd ($33.17):** AVAILABLE---- From eBay
+* **Western digital 512gb nvme ssd ($33.17):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **Teamgroup 1tb sata ssd ($73.04):** USED ---- From eBay
 * **Toshiba 512gb nvme ssd ($28.54):** USED ---- From eBay
+* **Western digital 512gb nvme ssd ($33.17):** USED---- From eBay
 * **512gb hdd:** USED ---- From one of the pc builds
 * **SAMSUNG 256gb sata ssd ($15)** USED ---- From a deal
 * **1tb hdd:** USED ---- From one of the pc builds
