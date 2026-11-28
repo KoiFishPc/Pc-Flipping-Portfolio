@@ -98,7 +98,11 @@ Power Supply: Highpower 650W
 
 Case: MSI
 
-**Cost:** $850 · **Sold:** — · **Profit:** —
+**Cost:** $850 · **Sold:** $1100 · **Profit:** $250
+
+Description: Bought the pc as a prebuilt and then relisted it. Super easy sale, free money basically. 
+
+**Lesson:** None.
 
 ![Build #19](pc_build_nineteen.jpg)
 
