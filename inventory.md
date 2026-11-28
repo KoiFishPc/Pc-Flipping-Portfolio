@@ -8,8 +8,8 @@
 * **Ryzen 5 7600X ($108.67):** AVAILABLE ---- From eBay
 * **Ryzen 7 7700X ($120):** AVAILABLE ---- From Facebook Marketplace
 * **Ryzen 3 3100X ($5):** AVAILABLE ---- From PC build #07
-* **AMD Ryzen 7 5800X 3.8GHz 8-Core ($143.70):** AVAILABLE ---- From eBay
-* **AMD Ryzen 5 5600 3.5GHz 6-Core with Wraith Stealth Cooler ($301.70):** AVAILABLE ---- From eBay (3 units)
+* **AMD Ryzen 7 5800X ($143.70):** AVAILABLE ---- From eBay
+* **AMD Ryzen 5 5600 3x ($100.57 each):** AVAILABLE ---- From eBay 
 ____________________________________________________________
 * **Ryzen 7 5800XT ($144):** USED ---- From eBay
 * **Ryzen 7 3800X ($60):** USED ---- From Facebook Marketplace
@@ -22,6 +22,7 @@ ____________________________________________________________
 * **Ryzen 5 5600 + Cooler ($80):** USED ---- From a deal
 
 ## GPU
+* **GTX 1080 ($80):** AVAILABLE ---- Facebook Marketplace
 * **RTX 5060 ($250):** AVAILABLE ---- Facebook Marketplace
 * **RTX 4070 ti ($520):** AVAILABLE ---- Facebook Marketplace
 * **GTX 1080 ($50):** AVAILABLE ---- From PC build #16
@@ -86,10 +87,10 @@ ____________________________________________________________
 * **Sandisk 1tb sata ssd ($78.29):** AVAILABLE ---- From eBay
 * **960gb sata ssd ($65.72):** AVAILABLE ---- From eBay
 * **512gb nvme ssd 3x ($34 each):** AVAILABLE ---- From eBay
+* **Western digital 512gb nvme ssd ($33.17):** AVAILABLE---- From eBay
 ____________________________________________________________
 * **Teamgroup 1tb sata ssd ($73.04):** USED ---- From eBay
 * **Toshiba 512gb nvme ssd ($28.54):** USED ---- From eBay
-* **Western digital 512gb nvme ssd ($33.17):** USED---- From eBay
 * **512gb hdd:** USED ---- From one of the pc builds
 * **SAMSUNG 256gb sata ssd ($15)** USED ---- From a deal
 * **1tb hdd:** USED ---- From one of the pc builds
