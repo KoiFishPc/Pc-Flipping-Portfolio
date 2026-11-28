@@ -65,7 +65,7 @@ CPU: Ryzen 5 2600 - 6 cores / 12 threads
 
 RAM: G.SKILL AEGIS 16GB - 3000mhz DDR4
 
-Storage: 512gb nvme ssd + Seagate 512gb Sata sshd
+Storage: 512gb nvme ssd + Seagate 500gb Sata sshd = 1tb total
 
 Motherboard: GIGABYTE B550 UD AC
 
@@ -73,7 +73,7 @@ Power Supply: RAIDMAX 650W
 
 Case: Gamdias AURA GC1 ELITE
 
-**Cost:** TBD · **Sold:** TBD · **Profit:** TBD
+**Cost:** $339.40 · **Sold:** TBD · **Profit:** TBD
 
 Description: TBD
 
