@@ -46,6 +46,8 @@ Power Supply: Raidmax Cobra Power 750W Gold
 
 Case: RAIDMAX Infinita i812 
 
+Cooler: Raidmax LCD AIO cooler
+
 **Cost:** TBD · **Sold:** TBD · **Profit:** TBD
 
 Description: TBD
@@ -73,9 +75,9 @@ Power Supply: RAIDMAX 650W
 
 Case: Gamdias AURA GC1 ELITE
 
-Cooler: Raidmax LCD AIO cooler
+Cooler: Cooler Master Hyper 212
 
-**Cost:** $339.40 · **Sold:** TBD · **Profit:** TBD
+**Cost:** $352.90 · **Sold:** TBD · **Profit:** TBD
 
 Description: TBD
 
