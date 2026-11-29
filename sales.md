@@ -29,22 +29,22 @@ Description: TBD
 
 ---
 
-## Build #24 · TBD
+## Build #24 · RTX 4070 TI / Ryzen 7 7700X
 *December 2026*
 
-GPU: TBD
+GPU: RTX 4070 ti
 
-CPU: TBD
+CPU: Ryzen 7 7700X
 
-RAM: TBD
+RAM: Corsair Vengeance 32GB - 5600mhz DDR5
 
-Storage: TBD
+Storage: Sandisk 1tb Sata SSD + Seagate 512gb Sata SSHD 
 
-Motherboard: TBD
+Motherboard: Gigabyte B850 GAMING WIFI6
 
-Power Supply: TBD
+Power Supply: Raidmax Cobra Power 750W Gold
 
-Case: TBD
+Case: RAIDMAX Infinita i812 
 
 **Cost:** TBD · **Sold:** TBD · **Profit:** TBD
 
@@ -56,7 +56,7 @@ Description: TBD
 
 ---
 
-## Build #23 · TBD
+## Build #23 · GTX 1080 / Ryzen 5 2600
 *December 2026*
 
 GPU: Zotac GTX 1080
@@ -72,6 +72,8 @@ Motherboard: GIGABYTE B550 UD AC
 Power Supply: RAIDMAX 650W
 
 Case: Gamdias AURA GC1 ELITE
+
+Cooler: Raidmax LCD AIO cooler
 
 **Cost:** $339.40 · **Sold:** TBD · **Profit:** TBD
 
