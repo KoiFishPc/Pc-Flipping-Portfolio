@@ -88,7 +88,7 @@ ____________________________________________________________
 ## STORAGE 
 * **ITEMPOWERS 2.5-inch 1TB SATA III ($71.85):** AVAILABLE ---- From eBay
 * **Kingston 240GB Sata SSD ($18.24):** AVAILABLE ---- From eBay
-* **Seagate 500gb sata ssd 6x ($11.06 each):** AVAILABLE ---- From eBay
+* **Seagate 500gb sata sshd 6x ($11.06 each):** AVAILABLE ---- From eBay
 * **Samsung 860 QVO 1TB ($78.74):** AVAILABLE ---- From eBay
 * **Sandisk 1tb sata ssd ($78.29):** AVAILABLE ---- From eBay
 * **960gb sata ssd ($65.72):** AVAILABLE ---- From eBay
