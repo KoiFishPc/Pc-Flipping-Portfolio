@@ -60,6 +60,8 @@ ____________________________________________________________
 * **Msi B550 ($60):** USED ---- From a deal
 
 ## RAM
+* **Silicon Power 16GB (2x8GB) DDR4-3200 ($53.78):** ---- From eBay
+* **Corsair Vengeance 32GB - 5600mhz DDR5 ($200):** ---- From a Friend
 * **OLOy 32gb - 3200mhz DDR4 ($94.72):** AVAILABLE ---- From eBay
 * **T-Force 32gb - 5600mhz DDR5 ($200):** AVAILABLE ---- From Facebook Marketplace
 * **Trident Royal 32GB - 4000mhz DDR4 ($90):** AVAILABLE ---- From PC build #07
@@ -84,6 +86,8 @@ ____________________________________________________________
 * **TEAMGROUP 16gb - 2400mhz DDR4 ($30):** USED ---- From PC build #03
 
 ## STORAGE 
+* **ITEMPOWERS 2.5-inch 1TB SATA III ($71.85):** AVAILABLE ---- From eBay
+* **Kingston 240GB Sata SSD ($18.24):** AVAILABLE ---- From eBay
 * **Seagate 500gb sata ssd 6x ($11.06 each):** AVAILABLE ---- From eBay
 * **Samsung 860 QVO 1TB ($78.74):** AVAILABLE ---- From eBay
 * **Sandisk 1tb sata ssd ($78.29):** AVAILABLE ---- From eBay
@@ -105,6 +109,7 @@ ____________________________________________________________
 * **240gb sata ssd:** BROKEN ---- from one of the pc builds
 
 ## PSU
+* **Raidmax Cobra Power 750W Gold ($27.78):** AVAILABLE ---- From eBay
 * **EVGA SuperNOVA 850 P2 ($37.84):** AVAILABLE ---- From eBay
 * **EVGA 1000W SuperNOVA GT ($40):** AVAILABLE ---- From eBay
 * **GAMEMAX 650W RGB ($30):** AVAILABLE ---- From eBay
@@ -121,6 +126,7 @@ ____________________________________________________________
 * **SEGOTEP GM 850W ($25):** USED---- From a deal
 
 ## COOLER
+* **Raidmax LCD AIO cooler ($30):** AVAILABLE ---- From Amazon
 * **Minorsonic CPU Cooler ($43.09):** AVAILABLE ---- From Amazon
 * **Cooler Master Hyper 212 2x ($13.50):** AVAILABLE ---- From Amazon
 * **Arctic Liquid Freezer II ($20):** AVAILABLE ---- From PC build #02
@@ -133,6 +139,7 @@ ____________________________________________________________
 * **Corsair Dual tower air cooler ($10):** USED ---- From a deal
   
 ## CASE
+** RAIDMAX Infinita i812 ($50):** AVAILABLE ---- From Amazon
 * **Formula V Line Air Power G1 3x ($44.21 each):** AVAILABLE ---- From Newegg
 * **Gamdias AURA GC1 ELITE 4x ($44.11 each):** AVAILABLLE ---- From Newegg
 * **AeroCool D502A ($53.05):** AVAILABLE ---- From Amazon
