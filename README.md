@@ -25,7 +25,7 @@ This is a personal record of my hardware resale workflow. I use this repo to doc
 | Metric | Value |
 | --- | ---: |
 | Starting Capital | $1,300 |
-| Current Net Worth | -$69.60 |
+| Current Net Worth | $78.53 |
 | Total Systems Flipped | 21 |
 
 ## Portfolio Overview
