@@ -48,7 +48,7 @@ Case: RAIDMAX Infinita i812
 
 Cooler: Raidmax LCD AIO cooler
 
-**Cost:** TBD · **Sold:** TBD · **Profit:** TBD
+**Cost:** $1,120.03 · **Sold:** TBD · **Profit:** TBD
 
 Description: TBD
 
