@@ -98,7 +98,11 @@ RAM: 16GB (2x8GB) DDR4-3200
 
 Storage: HPE 960GB SATA III
 
-**Cost:** $415.72 · **Sold:** — · **Profit:** —
+**Cost:** $415.72 · **Sold:** $600· **Profit:** $184.28
+
+Description: Bought it, upgraded it, sold it. Easy peasy
+
+**Lesson:** If you didn't do that much work, settle for less profit
 
 ![Build #22](pc_build_twentytwo.jpg)
 
