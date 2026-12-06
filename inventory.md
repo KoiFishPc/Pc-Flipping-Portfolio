@@ -86,7 +86,9 @@ ____________________________________________________________
 * **TEAMGROUP 16gb - 2400mhz DDR4 ($30):** USED ---- From PC build #03
 * **Silicon Power 16GB (2x8GB) DDR4-3200 CL22 Non-ECC 288-Pin DIMM ($53.78):** AVAILABLE ---- From eBay
 
-## STORAGE 
+## STORAGE
+* **Kingston SSDNow V300 SV300S37A 240GB 2.5-inch SATA SSD ($18.24):** AVAILABLE ---- From eBay
+* **ITEMPOWERS 2.5-inch 1TB SATA III (6.0 Gb/s) SSD ($71.85):** AVAILABLE ---- From eBay
 * **ITEMPOWERS 2.5-inch 1TB SATA III ($71.85):** AVAILABLE ---- From eBay
 * **Kingston 240GB Sata SSD ($18.24):** AVAILABLE ---- From eBay
 * **Seagate 500gb sata sshd 6x ($11.06 each):** AVAILABLE ---- From eBay
@@ -109,10 +111,6 @@ ____________________________________________________________
 * **512GB sata ssd ($30):** USED ---- From PC build #02
 * **240gb sata ssd:** BROKEN ---- from one of the pc builds
 * **Micron 1100 2TB 2.5-inch SATA III SSD ($118.28):** AVAILABLE ---- From eBay
-* **Toshiba 2280nm Solid State Drive 512GB M.2 NVMe Gen 3.0 x4 SSD ($38.69):** AVAILABLE ---- From eBay
-* **Kingston SSDNow V300 SV300S37A 240GB 2.5-inch SATA SSD ($18.24):** AVAILABLE ---- From eBay
-* **ITEMPOWERS 2.5-inch 1TB SATA III (6.0 Gb/s) SSD ($71.85):** AVAILABLE ---- From eBay
-
 ## PSU
 * **Raidmax Cobra Power 750W Gold ($27.78):** AVAILABLE ---- From eBay
 * **EVGA SuperNOVA 850 P2 ($37.84):** AVAILABLE ---- From eBay
