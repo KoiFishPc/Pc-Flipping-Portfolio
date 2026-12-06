@@ -84,6 +84,7 @@ ____________________________________________________________
 * **Corsair LED 16gb - 3200mhz DDR4 ($50):** USED ---- From a deal
 * **Corsair LED 16gb - 2666mhz DDR4 ($40):** USED ---- From PC build #04
 * **TEAMGROUP 16gb - 2400mhz DDR4 ($30):** USED ---- From PC build #03
+* **Silicon Power 16GB (2x8GB) DDR4-3200 CL22 Non-ECC 288-Pin DIMM ($53.78):** USED ---- From eBay
 
 ## STORAGE 
 * **ITEMPOWERS 2.5-inch 1TB SATA III ($71.85):** AVAILABLE ---- From eBay
@@ -107,6 +108,10 @@ ____________________________________________________________
 * **1tb sata ssd ($60):** USED ---- From PC build #04
 * **512GB sata ssd ($30):** USED ---- From PC build #02
 * **240gb sata ssd:** BROKEN ---- from one of the pc builds
+* **Micron 1100 2TB 2.5-inch SATA III SSD ($118.28):** USED ---- From eBay
+* **Toshiba 2280nm Solid State Drive 512GB M.2 NVMe Gen 3.0 x4 SSD ($38.69):** USED ---- From eBay
+* **Kingston SSDNow V300 SV300S37A 240GB 2.5-inch SATA SSD ($18.24):** USED ---- From eBay
+* **ITEMPOWERS 2.5-inch 1TB SATA III (6.0 Gb/s) SSD ($71.85):** USED ---- From eBay
 
 ## PSU
 * **Raidmax Cobra Power 750W Gold ($27.78):** AVAILABLE ---- From eBay
