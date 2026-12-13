@@ -1,8 +1,7 @@
 # Sales History
 
 [🏠 Home](README.md) · [💰 Sales History](sales.md) · [📦 Current Inventory](inventory.md)
-
-## Build #25 · TBD
+## Build #27 · TBD
 *December 2026*
 
 GPU: TBD
@@ -20,6 +19,60 @@ Power Supply: TBD
 Case: TBD
 
 **Cost:** TBD · **Sold:** TBD · **Profit:** TBD
+
+Description: TBD
+
+**Lesson:** TBD
+
+![Build #27](pc_build_twentyseven.jpg)
+
+---
+
+## Build #26 · TBD
+*December 2026*
+
+GPU: TBD
+
+CPU: TBD
+
+RAM: TBD
+
+Storage: TBD
+
+Motherboard: TBD
+
+Power Supply: TBD
+
+Case: TBD
+
+**Cost:** TBD · **Sold:** TBD · **Profit:** TBD
+
+Description: TBD
+
+**Lesson:** TBD
+
+![Build #26](pc_build_twentysix.jpg)
+
+---
+
+## Build #25 · RTX 5060 / Ryzen 5 9600X
+*December 2026*
+
+GPU: PNY RTX 5060 8GB
+
+CPU: Ryzen 5 9600X 6c/12t
+
+RAM: Corsair Vengeance 16gb - 6000mhz DDR5
+
+Storage: WD GREEN SN3000 1TB NVME SSD
+
+Motherboard: B650 AORUS ELITE AX
+
+Power Supply: 650W Highpower Gold
+
+Case: Fishtank Case
+
+**Cost:** $700 · **Sold:** TBD · **Profit:** TBD
 
 Description: TBD
 
