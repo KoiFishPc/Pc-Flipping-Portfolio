@@ -23,7 +23,7 @@ ____________________________________________________________
 
 ## GPU
 * **Zotac GTX 1080 ($80):** AVAILABLE ---- Facebook Marketplace
-* **RTX 5060 ($250):** AVAILABLE ---- Facebook Marketplace
+* **Gigabyte RTX 5060 8GB ($250):** AVAILABLE ---- Facebook Marketplace
 * **RTX 4070 ti ($520):** AVAILABLE ---- Facebook Marketplace
 * **EVGA GTX 1080 ($50):** AVAILABLE ---- From PC build #16
 ____________________________________________________________
