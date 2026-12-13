@@ -73,7 +73,7 @@ ____________________________________________________________
 * **G.SKILL FLARE X 32GB - 3200mhz DDR4 ($100):** AVAILABLE ---- From a deal
 * **G.SKILL AEGIS 16GB - 3000mhz DDR4 ($40):** AVAILABLE ---- From a deal
 * **Viper 16GB - 2800MHz DDR4 ($30):** AVAILABLE ---- From eBay
-* * **Silicon Power 16GB (2x8GB) DDR4-3200 ($53.78):** USED ---- From eBay
+* **Silicon Power 16GB (2x8GB) DDR4-3200 ($53.78):** USED ---- From eBay
 ____________________________________________________________
 * **RIPJAWS V 32gb - 3200mhz DDR4 ($75):** USED ---- From PC build #16
 * **Corsair Vengeance RGB Pro 16gb - 3200mhz DDR4 ($30)** USED ---- From PC build #15
