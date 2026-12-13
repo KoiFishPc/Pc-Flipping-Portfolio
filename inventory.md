@@ -126,7 +126,7 @@ ____________________________________________________________
 * **EVGA 650W BQ ($30):** AVAILABLE ---- IDK where
 * **RAIDMAX 650W 3x ($34 each):** AVAILABLE ---- From newegg
 * **EVGA 600W ($20):** AVAILABLE ---- From eBay
-* * **Rosewill VMG 750W ($42.68):** AVAILABLE ---- From eBay
+* **Rosewill VMG 750W ($42.68):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **EVGA 650W Supernova G2 ($30):** USED ---- From Facebook Marketplace
 * **850w modular ($20):** USED ---- From a deal
