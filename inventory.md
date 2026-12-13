@@ -150,7 +150,7 @@ ____________________________________________________________
 * **Corsair Dual tower air cooler ($10):** USED ---- From a deal
   
 ## CASE
-** RAIDMAX Infinita i812 ($50):** AVAILABLE ---- From Amazon
+* **RAIDMAX Infinita i812 ($50):** AVAILABLE ---- From Amazon
 * **Formula V Line Air Power G1 3x ($44.21 each):** AVAILABLE ---- From Newegg
 * **Gamdias AURA GC1 ELITE 4x ($44.11 each):** AVAILABLLE ---- From Newegg
 * **AeroCool D502A ($53.05):** AVAILABLE ---- From Amazon
