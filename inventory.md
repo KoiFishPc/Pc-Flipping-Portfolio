@@ -101,6 +101,10 @@ ____________________________________________________________
 * **Western digital 512gb nvme ssd ($33.17):** AVAILABLE ---- From eBay
 * **Crucial 2TB SATA SSD ($120):** AVAILABLE ---- From eBay
 * **Samsung 970 EVO Plus 1TB ($80):** AVAILABLE ---- From eBay
+* **Micron 1100 2TB SATA SSD ($118.28):** AVAILABLE ---- From eBay
+* **Toshiba Solid State Drive 512GB M.2 NVMe ($38.69):** AVAILABLE ---- From eBay
+* **Kingston 240GB SATA SSD ($18.24):** AVAILABLE ---- From eBay
+* **ITEMPOWERS 1TB SATA III SSD ($71.85):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **Teamgroup 1tb sata ssd ($73.04):** USED ---- From eBay
 * **Toshiba 512gb nvme ssd ($28.54):** USED ---- From eBay
@@ -114,10 +118,6 @@ ____________________________________________________________
 * **1tb sata ssd ($60):** USED ---- From PC build #04
 * **512GB sata ssd ($30):** USED ---- From PC build #02
 * **240gb sata ssd:** BROKEN ---- from one of the pc builds
-* **Micron 1100 2TB 2.5-inch SATA III SSD ($118.28):** USED ---- From eBay
-* **Toshiba 2280mm Solid State Drive 512GB M.2 NVMe Gen 3.0 x4 SSD KXG50ZNV512G ($38.69):** USED ---- From eBay
-* **Kingston SSDNow V300 240GB 2.5-inch SATA SSD ($18.24):** USED ---- From eBay
-* **ITEMPOWERS 2.5-inch 1TB SATA III SSD IPST3IT25IN ($71.85):** USED ---- From eBay
 ## PSU
 * **Raidmax Cobra Power 750W Gold ($27.78):** AVAILABLE ---- From eBay
 * **EVGA SuperNOVA 850 P2 ($37.84):** AVAILABLE ---- From eBay
