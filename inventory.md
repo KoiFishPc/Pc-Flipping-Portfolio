@@ -126,6 +126,7 @@ ____________________________________________________________
 * **EVGA 650W BQ ($30):** AVAILABLE ---- IDK where
 * **RAIDMAX 650W 3x ($34 each):** AVAILABLE ---- From newegg
 * **EVGA 600W ($20):** AVAILABLE ---- From eBay
+* * **Rosewill VMG 750W ($42.68):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **EVGA 650W Supernova G2 ($30):** USED ---- From Facebook Marketplace
 * **850w modular ($20):** USED ---- From a deal
@@ -154,7 +155,6 @@ ____________________________________________________________
 * **Formula V Line Air Power G1 3x ($44.21 each):** AVAILABLE ---- From Newegg
 * **Gamdias AURA GC1 ELITE 4x ($44.11 each):** AVAILABLLE ---- From Newegg
 * **AeroCool D502A ($53.05):** AVAILABLE ---- From Amazon
-* **Rosewill VMG ($42.68):** AVAILABLE ---- From eBay
 * **Black SFF case ($0):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **Lian Li V100 ($55):** USED ---- From Amazon
