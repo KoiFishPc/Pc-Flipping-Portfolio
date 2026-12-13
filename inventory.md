@@ -10,6 +10,7 @@
 * **Ryzen 3 3100X ($5):** AVAILABLE ---- From PC build #07
 * **AMD Ryzen 7 5800X ($143.70):** AVAILABLE ---- From eBay
 * **AMD Ryzen 5 5600 3x ($100.57 each):** AVAILABLE ---- From eBay
+* **Ryzen 7 5800XT ($150):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **Ryzen 7 5800XT ($144):** USED ---- From eBay
 * **Ryzen 7 3800X ($60):** USED ---- From Facebook Marketplace
@@ -24,6 +25,9 @@ ____________________________________________________________
 ## GPU
 * **Zotac GTX 1080 ($80):** AVAILABLE ---- Facebook Marketplace
 * **PNY RTX 5060 8GB ($250):** AVAILABLE ---- Facebook Marketplace
+* **Gigabyte RTX 5060 ($250):** AVAILABLE ---- From eBay
+* **GTX 1660 ($50):** AVAILABLE ---- From eBay
+* **GTX Titan X Maxwell 11GB ($75):** AVAILABLE ---- From eBay
 * **RTX 4070 ti ($520):** AVAILABLE ---- Facebook Marketplace
 * **EVGA GTX 1080 ($50):** AVAILABLE ---- From PC build #16
 ____________________________________________________________
@@ -47,6 +51,8 @@ ____________________________________________________________
 * **GIGABYTE B650 AORUS Elite AX ($77.16):** AVAILABLE ---- From eBay
 * **MSI B550M PRO-VDH WIFI ($38.69):** AVAILABLE ---- From eBay
 * **GIGABYTE B550 ($66.87):** AVAILABLE ---- From eBay
+* **MSI B450I Gaming Plus AC ($50):** AVAILABLE ---- From eBay
+* **ASUS ROG Strix Z370I ($50):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **AsRock B550M-C ($66.32):** USED ---- From eBay
 * **MSI X470 GAMING PLUS MAX ($49.74):** USED ---- From eBay
@@ -66,6 +72,7 @@ ____________________________________________________________
 * **Trident Royal 32GB - 4000mhz DDR4 ($90):** AVAILABLE ---- From PC build #07
 * **G.SKILL FLARE X 32GB - 3200mhz DDR4 ($100):** AVAILABLE ---- From a deal
 * **G.SKILL AEGIS 16GB - 3000mhz DDR4 ($40):** AVAILABLE ---- From a deal
+* **Viper 16GB - 2800MHz DDR4 ($30):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **RIPJAWS V 32gb - 3200mhz DDR4 ($75):** USED ---- From PC build #16
 * **Corsair Vengeance RGB Pro 16gb - 3200mhz DDR4 ($30)** USED ---- From PC build #15
@@ -92,6 +99,8 @@ ____________________________________________________________
 * **960gb sata ssd ($65.72):** AVAILABLE ---- From eBay
 * **512gb nvme ssd 3x ($34 each):** AVAILABLE ---- From eBay
 * **Western digital 512gb nvme ssd ($33.17):** AVAILABLE ---- From eBay
+* **Crucial 2TB SATA SSD ($120):** AVAILABLE ---- From eBay
+* **Samsung 970 EVO Plus 1TB ($80):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **Teamgroup 1tb sata ssd ($73.04):** USED ---- From eBay
 * **Toshiba 512gb nvme ssd ($28.54):** USED ---- From eBay
@@ -113,6 +122,7 @@ ____________________________________________________________
 * **GAMEMAX 650W RGB ($30):** AVAILABLE ---- From eBay
 * **EVGA 650W BQ ($30):** AVAILABLE ---- IDK where
 * **RAIDMAX 650W 3x ($34 each):** AVAILABLE ---- From newegg
+* **EVGA 600W ($20):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **EVGA 650W Supernova G2 ($30):** USED ---- From Facebook Marketplace
 * **850w modular ($20):** USED ---- From a deal
@@ -141,6 +151,8 @@ ____________________________________________________________
 * **Formula V Line Air Power G1 3x ($44.21 each):** AVAILABLE ---- From Newegg
 * **Gamdias AURA GC1 ELITE 4x ($44.11 each):** AVAILABLLE ---- From Newegg
 * **AeroCool D502A ($53.05):** AVAILABLE ---- From Amazon
+* **Rosewill VMG ($42.68):** AVAILABLE ---- From eBay
+* **Black SFF case ($0):** AVAILABLE ---- From eBay
 ____________________________________________________________
 * **Lian Li V100 ($55):** USED ---- From Amazon
 * **EVGA DG-7 ($10):** USED ---- from Facebook Marketplace
@@ -165,4 +177,4 @@ ____________________________________________________________
 * **Mirror case fans 6x ($6.16 each):** USED ---- From Amazon
 * **AsianHorse Extension Cables ($22):** USED ---- From Amazon
 * **AsianHorse Extension Cables ($20):** USED ---- From Amazon
-* **3x Thermaltake fans ($10.50):** USED ---- From Amazon
+* **3x Thermaltake fans ($10.50):** USED ---- From a deal
