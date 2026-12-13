@@ -60,7 +60,6 @@ ____________________________________________________________
 * **Msi B550 ($60):** USED ---- From a deal
 
 ## RAM
-* **Silicon Power 16GB (2x8GB) DDR4-3200 ($53.78):** ---- From eBay
 * **Corsair Vengeance 32GB - 5600mhz DDR5 ($200):** ---- From a Friend
 * **OLOy 32gb - 3200mhz DDR4 ($94.72):** AVAILABLE ---- From eBay
 * **T-Force 32gb - 5600mhz DDR5 ($200):** AVAILABLE ---- From Facebook Marketplace
@@ -87,10 +86,6 @@ ____________________________________________________________
 * **Silicon Power 16GB (2x8GB) DDR4-3200 CL22 Non-ECC 288-Pin DIMM ($53.78):** AVAILABLE ---- From eBay
 
 ## STORAGE
-* **Kingston SSDNow V300 SV300S37A 240GB 2.5-inch SATA SSD ($18.24):** AVAILABLE ---- From eBay
-* **ITEMPOWERS 2.5-inch 1TB SATA III (6.0 Gb/s) SSD ($71.85):** AVAILABLE ---- From eBay
-* **ITEMPOWERS 2.5-inch 1TB SATA III ($71.85):** AVAILABLE ---- From eBay
-* **Kingston 240GB Sata SSD ($18.24):** AVAILABLE ---- From eBay
 * **Seagate 500gb sata sshd 6x ($11.06 each):** AVAILABLE ---- From eBay
 * **Samsung 860 QVO 1TB ($78.74):** AVAILABLE ---- From eBay
 * **Sandisk 1tb sata ssd ($78.29):** AVAILABLE ---- From eBay
